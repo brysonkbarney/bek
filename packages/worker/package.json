@@ -21,7 +21,7 @@
     "@bek/sandbox": "workspace:*"
   },
   "devDependencies": {
-    "tsx": "^4.21.0",
+    "tsx": "^4.23.13",
     "typescript": "^5.9.3",
     "vitest": "^4.0.16"
   }
